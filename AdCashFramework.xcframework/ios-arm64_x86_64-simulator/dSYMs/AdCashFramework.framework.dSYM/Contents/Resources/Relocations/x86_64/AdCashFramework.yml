@@ -1,6 +1,6 @@
 ---
 triple:          'x86_64-apple-darwin'
-binary-path:     '/Users/jun/Library/Developer/Xcode/DerivedData/AdCashFramework-drqlwxazvcmrsxccxxeuinchgwec/Build/Intermediates.noindex/ArchiveIntermediates/AdCashFramework/InstallationBuildProductsLocation/Library/Frameworks/AdCashFramework.framework/AdCashFramework'
+binary-path:     '/Users/jun/Library/Developer/Xcode/DerivedData/AdCashFramework-frhrxnfruigvnaeucvaziptkychu/Build/Intermediates.noindex/ArchiveIntermediates/AdCashFramework/InstallationBuildProductsLocation/Library/Frameworks/AdCashFramework.framework/AdCashFramework'
 relocations:
   - { offset: 0x51892, size: 0x8, addend: 0x0, symName: _AdCashFrameworkVersionString, symObjAddr: 0x0, symBinAddr: 0x57B80, symSize: 0x0 }
   - { offset: 0x518C9, size: 0x8, addend: 0x0, symName: _AdCashFrameworkVersionNumber, symObjAddr: 0x38, symBinAddr: 0x57BB8, symSize: 0x0 }

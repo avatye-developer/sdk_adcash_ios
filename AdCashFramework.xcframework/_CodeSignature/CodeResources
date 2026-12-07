@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/AdCashFramework.framework/AdCashFramework</key>
 		<data>
-		Povmsof81szTnhT/Qt190XAYCgY=
+		i4fGkimQD5gMtKO8pAn7+9fcmHo=
 		</data>
 		<key>ios-arm64/AdCashFramework.framework/Assets.car</key>
 		<data>
@@ -22,11 +22,11 @@
 		</data>
 		<key>ios-arm64/AdCashFramework.framework/Info.plist</key>
 		<data>
-		72+t2i7jA7STRySNvaKOxRCQ1m8=
+		XRgF5rf2q7ygZKFIsvh+YpqGlys=
 		</data>
 		<key>ios-arm64/AdCashFramework.framework/Modules/AdCashFramework.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		S/uUqIb8XTB07tVGx1y1J73uPKY=
+		kS3ACTt4oLtAJiCIQ5g5AhzPfaI=
 		</data>
 		<key>ios-arm64/AdCashFramework.framework/Modules/AdCashFramework.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -54,11 +54,11 @@
 		</data>
 		<key>ios-arm64/dSYMs/AdCashFramework.framework.dSYM/Contents/Resources/DWARF/AdCashFramework</key>
 		<data>
-		HvwjWCZoUU7lLOn9RpLD8L9hInY=
+		MubgGzESpL1JDS5VQGtwbiwge+8=
 		</data>
 		<key>ios-arm64/dSYMs/AdCashFramework.framework.dSYM/Contents/Resources/Relocations/aarch64/AdCashFramework.yml</key>
 		<data>
-		CgbLvOFag9Nv+YZj0gyUSAHh2ds=
+		ADGhezhXIzdxkkR3b4qUoYyGcZM=
 		</data>
 		<key>ios-arm64/dSYMs/AdCashFramework.framework.dSYM/Contents/Resources/Swift/aarch64/APSSPSDK.swiftinterface</key>
 		<data>
@@ -66,7 +66,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AdCashFramework.framework/AdCashFramework</key>
 		<data>
-		rH9yp70O0AsDKhuRC8QuBuRpa5w=
+		AKvZAFJWa7JmUCSyxlhDg/mWm+k=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AdCashFramework.framework/Assets.car</key>
 		<data>
@@ -82,11 +82,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AdCashFramework.framework/Info.plist</key>
 		<data>
-		S4FJm4GRrNUgWqukuPJ95aSwkVI=
+		9PgKsf19hGGHodfaoaB9fa/plq8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AdCashFramework.framework/Modules/AdCashFramework.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		qvhyA1xoMHZfWSgCh1Dr3WjD4L0=
+		RlSAvclMSKETrXMoX1FIo+4G62A=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AdCashFramework.framework/Modules/AdCashFramework.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -102,7 +102,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AdCashFramework.framework/Modules/AdCashFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		qvhyA1xoMHZfWSgCh1Dr3WjD4L0=
+		RlSAvclMSKETrXMoX1FIo+4G62A=
 		</data>
 		<key>ios-arm64_x86_64-simulator/AdCashFramework.framework/Modules/AdCashFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -126,7 +126,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/AdCashFramework.framework/_CodeSignature/CodeResources</key>
 		<data>
-		SDNyVdIIm6rPEuPv83oXXdMSXiM=
+		dCvHXiVoHah2kt1yLTt468zcpac=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/AdCashFramework.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -134,15 +134,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/AdCashFramework.framework.dSYM/Contents/Resources/DWARF/AdCashFramework</key>
 		<data>
-		dUEFEV2QCGuZ0ycccDPa9AF4JLU=
+		C/20hs1xZIxMGSQwNl24qBRejUk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/AdCashFramework.framework.dSYM/Contents/Resources/Relocations/aarch64/AdCashFramework.yml</key>
 		<data>
-		ve0STSjjLiGlp9Qy0d4yhfZ8RoE=
+		uYOgryEDy2IHkTMH/Y/C2EOTLzM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/AdCashFramework.framework.dSYM/Contents/Resources/Relocations/x86_64/AdCashFramework.yml</key>
 		<data>
-		k3IFjke3CQhmDZuc1xaOZicMM0I=
+		IKmckOULLckIttOStLaq2iz6t+U=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/AdCashFramework.framework.dSYM/Contents/Resources/Swift/aarch64/APSSPSDK.swiftinterface</key>
 		<data>
@@ -159,7 +159,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hH01nkhlSqMpaWyZ87uOialgcCyJ2//3jXo9sj0/qMA=
+			Fl6PPQUQQ/2vQPnQfxf9dgbNirpYCmb027uPgthmyKY=
 			</data>
 		</dict>
 		<key>ios-arm64/AdCashFramework.framework/Assets.car</key>
@@ -187,14 +187,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LqWT9CWzffTlG14k6WltpHhfE0upFJfc7f6WPT+Kecw=
+			OM6Ab5G9NPSVeAdHZnjWEEzZIDbDHhsK348v24BA8uY=
 			</data>
 		</dict>
 		<key>ios-arm64/AdCashFramework.framework/Modules/AdCashFramework.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hgJRkiMPAoktkSh8UZJT7ZJjO+ywFgQMUzlyGt6MXMI=
+			SPZaGN4qRhSTOiPsDez1eZuLrwf7fT4kLv28KUo5Drk=
 			</data>
 		</dict>
 		<key>ios-arm64/AdCashFramework.framework/Modules/AdCashFramework.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -243,14 +243,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lsb9/1Q+Rdiyr/AH3wX2fH/ooEWZOVXvN4pggxR4UqI=
+			Pm4YYGPknNP386wrOhGwesJrEXmYLJtOjkBy6ZYkTkU=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/AdCashFramework.framework.dSYM/Contents/Resources/Relocations/aarch64/AdCashFramework.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Jvqq7Wpaii3O2ij5LKjZOwmKxXWSCgxHty64o52YIk4=
+			X5hga0kjIEvcZNbn5JyFCE2pN2k1aVFi35BlPr/YrfI=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/AdCashFramework.framework.dSYM/Contents/Resources/Swift/aarch64/APSSPSDK.swiftinterface</key>
@@ -264,7 +264,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LcAvpnpETZ6kjIlFIR5T+nMiIca4oUZ8qSluK+a8Gys=
+			Em9E7jkKee5vVn0mxd22mzekNGSTHH0HmCQkYsa2r64=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AdCashFramework.framework/Assets.car</key>
@@ -292,14 +292,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7+J8jHt5BcIGmhBcf40x4K0mMckB4xE9trCgtdL7Awc=
+			7OP9zsytxMkurj0fNnA/zgSNmQ14HWGXIGqkBEi83NE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AdCashFramework.framework/Modules/AdCashFramework.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7tSFyOxp4bNRiv84waU5XA5iYrbqtmJcnJHiMr7vI6Y=
+			vmlhkpmQU3I8iqLaVkYI1KpvzqUSCknJUPvdgxxFbMs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AdCashFramework.framework/Modules/AdCashFramework.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -327,7 +327,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7tSFyOxp4bNRiv84waU5XA5iYrbqtmJcnJHiMr7vI6Y=
+			vmlhkpmQU3I8iqLaVkYI1KpvzqUSCknJUPvdgxxFbMs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/AdCashFramework.framework/Modules/AdCashFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -369,7 +369,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DeSSh/uvTCWtnm4KTJ+T+VDYGfx2UeDcDGuWB9d8bY4=
+			u/QDRhGw2rps3p1QpCp/fnyIJuF2L6pC+RQ/m5lkrsA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/AdCashFramework.framework.dSYM/Contents/Info.plist</key>
@@ -383,21 +383,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			WlTqEBuEeM+15xj2ukCSEsYaxULwydyUORQi/UjkdIU=
+			bDjUQGKEUMLXOfgMSvecIinvVHzADo/E8WQnipeNECA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/AdCashFramework.framework.dSYM/Contents/Resources/Relocations/aarch64/AdCashFramework.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zt121MFHeJdxnB2cB0tMkEDT/ut6EJz9c3kedgfcqic=
+			WrWM7i/NF0/sW6NTX8mVGu8g63DAh3bTokMcReXpswI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/AdCashFramework.framework.dSYM/Contents/Resources/Relocations/x86_64/AdCashFramework.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DMSE5bKMHy/LabzN6oy5hNRM635+zjrsvTVSWHMOuPo=
+			GkrHBohe/gY7ks/MypGbtRhgqdqvJ2yreRCTj7eZqJU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/AdCashFramework.framework.dSYM/Contents/Resources/Swift/aarch64/APSSPSDK.swiftinterface</key>

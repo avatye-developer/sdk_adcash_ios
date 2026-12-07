@@ -7225,553 +7225,553 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
       "kind": "IntegerLiteral",
       "offset": 636,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
       "kind": "IntegerLiteral",
       "offset": 642,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
       "kind": "IntegerLiteral",
       "offset": 652,
       "length": 3,
       "value": "300"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
       "kind": "IntegerLiteral",
       "offset": 665,
       "length": 3,
       "value": "250"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
       "kind": "BooleanLiteral",
       "offset": 728,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
       "kind": "BooleanLiteral",
       "offset": 1156,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
       "kind": "StringLiteral",
       "offset": 1305,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
       "kind": "StringLiteral",
       "offset": 1386,
       "length": 12,
       "value": "\"icon_close\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/AdView\/InterstitialAdModule.swift",
       "kind": "BooleanLiteral",
       "offset": 1565,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/AdCashLogger.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/AdCashLogger.swift",
       "kind": "IntegerLiteral",
       "offset": 199,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/AdCashLogger.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/AdCashLogger.swift",
       "kind": "IntegerLiteral",
       "offset": 217,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/AdCashLogger.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/AdCashLogger.swift",
       "kind": "IntegerLiteral",
       "offset": 236,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/AdCashLogger.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/AdCashLogger.swift",
       "kind": "IntegerLiteral",
       "offset": 254,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/AdCashLogger.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/AdCashLogger.swift",
       "kind": "StringLiteral",
       "offset": 738,
       "length": 19,
       "value": "\"com.avatye.adcash\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/AdCashLogger.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/AdCashLogger.swift",
       "kind": "StringLiteral",
       "offset": 777,
       "length": 8,
       "value": "\"AdCash\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
       "kind": "IntegerLiteral",
       "offset": 520,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
       "kind": "IntegerLiteral",
       "offset": 531,
       "length": 14,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
       "kind": "IntegerLiteral",
       "offset": 555,
       "length": 17,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
       "kind": "IntegerLiteral",
       "offset": 582,
       "length": 13,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
       "kind": "IntegerLiteral",
       "offset": 605,
       "length": 9,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
       "kind": "IntegerLiteral",
       "offset": 624,
       "length": 12,
       "value": "5"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
       "kind": "IntegerLiteral",
       "offset": 646,
       "length": 7,
       "value": "6"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
       "kind": "IntegerLiteral",
       "offset": 663,
       "length": 15,
       "value": "7"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
       "kind": "IntegerLiteral",
       "offset": 688,
       "length": 21,
       "value": "8"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
       "kind": "IntegerLiteral",
       "offset": 719,
       "length": 16,
       "value": "9"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
       "kind": "IntegerLiteral",
       "offset": 745,
       "length": 24,
       "value": "10"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
       "kind": "IntegerLiteral",
       "offset": 779,
       "length": 10,
       "value": "11"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AdCashErrorModel.swift",
       "kind": "IntegerLiteral",
       "offset": 799,
       "length": 18,
       "value": "12"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
       "kind": "IntegerLiteral",
       "offset": 165,
       "length": 5,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
       "kind": "IntegerLiteral",
       "offset": 253,
       "length": 9,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
       "kind": "IntegerLiteral",
       "offset": 272,
       "length": 9,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
       "kind": "IntegerLiteral",
       "offset": 291,
       "length": 7,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
       "kind": "IntegerLiteral",
       "offset": 1092,
       "length": 18,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
       "kind": "IntegerLiteral",
       "offset": 1120,
       "length": 15,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
       "kind": "IntegerLiteral",
       "offset": 1145,
       "length": 17,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
       "kind": "IntegerLiteral",
       "offset": 1172,
       "length": 17,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/AdTypeSize.swift",
       "kind": "IntegerLiteral",
       "offset": 1199,
       "length": 23,
       "value": "5"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/BannerAdView.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/BannerAdView.swift",
       "kind": "BooleanLiteral",
       "offset": 1197,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/BannerAdView.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/BannerAdView.swift",
       "kind": "IntegerLiteral",
       "offset": 3442,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Services.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Services.swift",
       "kind": "StringLiteral",
       "offset": 256,
       "length": 5,
       "value": "\"GET\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Services.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Services.swift",
       "kind": "StringLiteral",
       "offset": 1261,
       "length": 5,
       "value": "\"GET\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Services.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Services.swift",
       "kind": "StringLiteral",
       "offset": 1792,
       "length": 5,
       "value": "\"GET\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/BannerAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/BannerAdLoader.swift",
       "kind": "BooleanLiteral",
       "offset": 2470,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/BannerAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/BannerAdLoader.swift",
       "kind": "BooleanLiteral",
       "offset": 2532,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/BannerAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/BannerAdLoader.swift",
       "kind": "IntegerLiteral",
       "offset": 8543,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdCashInit.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdCashInit.swift",
       "kind": "IntegerLiteral",
       "offset": 432,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdCashInit.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdCashInit.swift",
       "kind": "IntegerLiteral",
       "offset": 518,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdCashInit.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdCashInit.swift",
       "kind": "IntegerLiteral",
       "offset": 630,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdCashInit.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdCashInit.swift",
       "kind": "StringLiteral",
       "offset": 3618,
       "length": 34,
       "value": "\"com.avatye.adcash.apsspInitState\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdCashInit.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdCashInit.swift",
       "kind": "Array",
       "offset": 3829,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Util\/CommonUtil.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Util\/CommonUtil.swift",
       "kind": "StringLiteral",
       "offset": 161,
       "length": 22,
       "value": "\"AvatyeAdCashResource\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/InterstitialAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/InterstitialAdLoader.swift",
       "kind": "BooleanLiteral",
       "offset": 1247,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/InterstitialAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/InterstitialAdLoader.swift",
       "kind": "BooleanLiteral",
       "offset": 1308,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/InterstitialAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/InterstitialAdLoader.swift",
       "kind": "BooleanLiteral",
       "offset": 1670,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/InterstitialAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/InterstitialAdLoader.swift",
       "kind": "BooleanLiteral",
       "offset": 2517,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/InterstitialAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/InterstitialAdLoader.swift",
       "kind": "BooleanLiteral",
       "offset": 3476,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/UnifiedAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/UnifiedAdLoader.swift",
       "kind": "StringLiteral",
       "offset": 2517,
       "length": 17,
       "value": "\"UnifiedAdLoader\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/UnifiedAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/UnifiedAdLoader.swift",
       "kind": "Array",
       "offset": 2817,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/UnifiedAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/UnifiedAdLoader.swift",
       "kind": "IntegerLiteral",
       "offset": 3418,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/UnifiedAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/UnifiedAdLoader.swift",
       "kind": "BooleanLiteral",
       "offset": 3446,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/UnifiedAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/UnifiedAdLoader.swift",
       "kind": "BooleanLiteral",
       "offset": 3553,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
       "kind": "StringLiteral",
       "offset": 653,
       "length": 16,
       "value": "\"NativeAdLoader\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
       "kind": "BooleanLiteral",
       "offset": 839,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
       "kind": "Array",
       "offset": 966,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
       "kind": "StringLiteral",
       "offset": 1003,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
       "kind": "IntegerLiteral",
       "offset": 1049,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
       "kind": "IntegerLiteral",
       "offset": 1417,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
       "kind": "BooleanLiteral",
       "offset": 1452,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
       "kind": "BooleanLiteral",
       "offset": 1483,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
       "kind": "IntegerLiteral",
       "offset": 12966,
       "length": 5,
       "value": "1200"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
       "kind": "IntegerLiteral",
       "offset": 13018,
       "length": 3,
       "value": "628"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/NativeAdLoader.swift",
       "kind": "IntegerLiteral",
       "offset": 13715,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AppAdUnitGroupModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AppAdUnitGroupModel.swift",
       "kind": "StringLiteral",
       "offset": 906,
       "length": 8,
       "value": "\"Banner\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AppAdUnitGroupModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AppAdUnitGroupModel.swift",
       "kind": "StringLiteral",
       "offset": 939,
       "length": 14,
       "value": "\"Interstitial\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/Network\/Model\/AppAdUnitGroupModel.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/Network\/Model\/AppAdUnitGroupModel.swift",
       "kind": "StringLiteral",
       "offset": 972,
       "length": 8,
       "value": "\"Native\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/AdView\/NativeAdView.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/AdView\/NativeAdView.swift",
       "kind": "StringLiteral",
       "offset": 2082,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/AdView\/NativeAdView.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/AdView\/NativeAdView.swift",
       "kind": "StringLiteral",
       "offset": 2115,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/jun\/XcodeProject\/PointHomeSdk\/src_adcash_ios\/AdCashFramework\/classes\/AdLoader\/AdView\/NativeAdView.swift",
+      "filePath": "\/Users\/jun\/adcash-workspace\/ios\/AdCashFramework\/classes\/AdLoader\/AdView\/NativeAdView.swift",
       "kind": "IntegerLiteral",
       "offset": 9190,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/jun\/Library\/Developer\/Xcode\/DerivedData\/AdCashFramework-drqlwxazvcmrsxccxxeuinchgwec\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AdCashFramework\/IntermediateBuildFilesPath\/AdCashFramework.build\/Release-iphoneos\/AdCashFramework.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/jun\/Library\/Developer\/Xcode\/DerivedData\/AdCashFramework-frhrxnfruigvnaeucvaziptkychu\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AdCashFramework\/IntermediateBuildFilesPath\/AdCashFramework.build\/Release-iphoneos\/AdCashFramework.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 732,
       "length": 12,
