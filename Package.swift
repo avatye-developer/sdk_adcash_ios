@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
     name: "AvatyeAdCash",
     platforms: [
-        .iOS(.v13)
+        .iOS(.v15)
     ],
     products: [
         .library(
@@ -20,10 +20,9 @@ let package = Package(
         // 핀 정책: 하한은 실제 빌드에 링크한 버전, 상한은 마이너(= 패치까지만 자동 수신).
         // podspec 과 같은 해집합이며 양 채널을 항상 같은 값으로 맞춘다.
         //
-        // 4.2.x 예외(4.2.4~): 상한을 3.4.5 미만으로 둔다. APSSPSDK 가 패치 버전인 3.4.5 에서
-        // 최소 iOS 를 13 → 15 로 올렸다. SPM 은 버전을 고를 때 플랫폼을 보지 않으므로 상한이
-        // 3.5.0 이면 3.4.5 이상이 선택되고, iOS 13 인 이 패키지의 래퍼 타깃이 iOS 15 product 에
-        // 의존하게 되어 Xcode 26 이하에서 빌드가 실패한다. iOS 15 라인은 4.3.0 부터다.
+        // 최소 iOS 는 범위 안 모든 APSSPSDK 버전의 최소 iOS 이상이어야 한다. SPM 은 버전을 고를 때
+        // 플랫폼을 보지 않으므로, 범위에 더 높은 최소 iOS 를 요구하는 버전이 있으면 래퍼 타깃에서
+        // 플랫폼 오류가 난다(APSSPSDK 3.4.5 가 패치에서 iOS 13 → 15 로 올린 사례). iOS 13 은 4.2.x 라인.
         //
         // exact 를 쓰지 않는 이유:
         //   ① 3.4.0 부터 미디에이션 어댑터가 네트워크별 저장소로 분리됐고 각 어댑터가 core 를
@@ -35,7 +34,7 @@ let package = Package(
         // 메이저까지 열지 않는 이유: 검증하지 않은 마이너 업그레이드가 조용히 들어오는 것을 막는다.
         .package(
             url: "https://github.com/IGAWorksDev/ap-APSSPSDK-SPM",
-            "3.4.1"..<"3.4.5"
+            .upToNextMinor(from: "3.4.6")
         )
     ],
     targets: [

@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		V6kUwBoo+YaRLdfKzIscSRO726w=
+		VFMGQfYMLo7FoD5VnObR5Nn9kH0=
 		</data>
 		<key>GFPNativeSimpleAdView.nib</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		9PgKsf19hGGHodfaoaB9fa/plq8=
+		YAbSNC5DtCVwbYIPXkQHNeWbF4Y=
 		</data>
 		<key>Modules/AdCashFramework.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -26,19 +26,19 @@
 		</data>
 		<key>Modules/AdCashFramework.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		lR+/quvNB0bx4lRZwcv11U40xGE=
+		kUZXK0I2dAacEeFG4wCnzioZDFg=
 		</data>
 		<key>Modules/AdCashFramework.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		3jCfN68Tz30tPLsRFORdx2+FuL4=
+		XwGS+N1Gei0l0p0OjSR1NL62tNY=
 		</data>
 		<key>Modules/AdCashFramework.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		lR+/quvNB0bx4lRZwcv11U40xGE=
+		kUZXK0I2dAacEeFG4wCnzioZDFg=
 		</data>
 		<key>Modules/AdCashFramework.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		GyFG8Fz0ufnFhEqRHI+oDrbxtlM=
+		O/FtutDL/nS9DzMSRHg3YnY2dKs=
 		</data>
 		<key>Modules/AdCashFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -46,19 +46,19 @@
 		</data>
 		<key>Modules/AdCashFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		Nqt+wqebAwgPsT4pvZyjlYOv02M=
+		tyKtVm/2FAW6sFrrs7QcDFsyRhw=
 		</data>
 		<key>Modules/AdCashFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		FI0xqt4Ozpy1CoiZMCjOeygFN7Y=
+		TQRWFkTiIRekJXa9dsXHmwh3hPE=
 		</data>
 		<key>Modules/AdCashFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Nqt+wqebAwgPsT4pvZyjlYOv02M=
+		tyKtVm/2FAW6sFrrs7QcDFsyRhw=
 		</data>
 		<key>Modules/AdCashFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		OxA/IfLrOeJQrhWqf1aRvg8+L/o=
+		ySks843ih+TDnO8s5DY7v7r3fIQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -75,7 +75,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OcKuzQBMD/QdDVvvlstnbeBlP+eBLl0i3SE+a6Sm91E=
+			p7/FsPIyXY6NFkEO2zNAwQXpccwGTBY2G690uR0d6y4=
 			</data>
 		</dict>
 		<key>GFPNativeSimpleAdView.nib</key>
@@ -103,28 +103,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ofafSvDt5fufx/18+MYrNVPuFHwMO7f8nUht2k7zV8U=
+			emtpLQpjD29MsHVGto54D43nYgGPkJZDp1cZGUwz2pc=
 			</data>
 		</dict>
 		<key>Modules/AdCashFramework.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q1Nr0VwcROjJAM7LBDEUg5yOir81EnhkD92/zCe+IV0=
+			71CYZrLf/4YfMsX1fXDw+aMldVAs/Bi2bFjqEIr99a8=
 			</data>
 		</dict>
 		<key>Modules/AdCashFramework.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ofafSvDt5fufx/18+MYrNVPuFHwMO7f8nUht2k7zV8U=
+			emtpLQpjD29MsHVGto54D43nYgGPkJZDp1cZGUwz2pc=
 			</data>
 		</dict>
 		<key>Modules/AdCashFramework.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wXjz4Zos2S3nWYZ3MA+n3EMche8GEEjgwcL81tniBCo=
+			e8VgVA2M9EqZ+8pYzFS2nYwOG0nTFPsUbnlP1vgL+/o=
 			</data>
 		</dict>
 		<key>Modules/AdCashFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -138,28 +138,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jUZj9+4EncoPZEsmtybYTYA7dcmTT8EDRrtt0GTMidI=
+			K13ocGyBxi6jkQCPpM75RPd9ZzwBPlqxHnNFFgf0R7w=
 			</data>
 		</dict>
 		<key>Modules/AdCashFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/ci+4QtrRLDj92FOn3bshSHbMM+Ru1MPm1rzDNOMO/o=
+			Ps1GkPuqy9QMKVX8JUmBCj4VoDrOvSWv0gGcI+FIJiE=
 			</data>
 		</dict>
 		<key>Modules/AdCashFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jUZj9+4EncoPZEsmtybYTYA7dcmTT8EDRrtt0GTMidI=
+			K13ocGyBxi6jkQCPpM75RPd9ZzwBPlqxHnNFFgf0R7w=
 			</data>
 		</dict>
 		<key>Modules/AdCashFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PvvDVoT+mF/9+sw8bsXzSt4pF7nsbpyTz+GxjKRR3a0=
+			y8U/urGo6UnOhCNGm/2N2KN38iHwJ/RqV3w3PR41Csk=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
